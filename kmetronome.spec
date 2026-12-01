@@ -4,12 +4,12 @@
 
 Summary:		QT MIDI Metronome using ALSA Sequencer
 Name:		kmetronome
-Version:		1.4.1
+Version:		1.4.2
 Release:		1
 License:		GPLv2+
 Url:		https://kmetronome.sourceforge.io/
 Group:		Sound
-Source0:	https://download.sourceforge.net/kmetronome/%{name}-%{version}.tar.bz2
+Source0:	https://github.com/pedrolcl/kmetronome/archive/v%{version}/%{name}-%{version}.tar.gz
 BuildRequires:		cmake >= 3.16
 BuildRequires:		gettext
 BuildRequires:		gzip-utils
