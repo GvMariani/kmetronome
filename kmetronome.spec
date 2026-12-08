@@ -6,9 +6,9 @@ Summary:		QT MIDI Metronome using ALSA Sequencer
 Name:		kmetronome
 Version:		1.4.2
 Release:		1
-License:		GPLv2+
-Url:		https://kmetronome.sourceforge.io/
+License:		GPL-2.0-or-later
 Group:		Sound
+Url:		https://kmetronome.sourceforge.io/
 Source0:	https://github.com/pedrolcl/kmetronome/archive/v%{version}/%{name}-%{version}.tar.gz
 BuildRequires:		cmake >= 3.16
 BuildRequires:		make
@@ -26,10 +26,10 @@ BuildRequires:		cmake(Qt6Svg)
 BuildRequires:		cmake(Qt6SvgWidgets)
 BuildRequires:		cmake(Qt6Widgets)
 BuildRequires:		pkgconfig(alsa)
-BuildRequires:		pkgconfig(drumstick-alsa) >= 2.10.0
+BuildRequires:		pkgconfig(drumstick-alsa) >= 2.11.2
 BuildRequires:		pkgconfig(vulkan)
 BuildRequires:		pkgconfig(xkbcommon-x11)
-Requires:	drumstick >= 2.10.0
+Requires:	drumstick >= 2.11.2
 
 %description
 A MIDI metronome with QT interface, based on the ALSA sequencer. The intended
